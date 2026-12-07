@@ -8,25 +8,25 @@
 
 // Every photo on the Media page (job = which job page it belongs to)
 const photos = [
-    { job: "job1", src: "images/job1/photo1.jpg", alt: "1st Gen March 05 event flyer" },
-    { job: "job1", src: "images/job1/photo2.jpg", alt: "1st Gen March 05 record flyer" },
-    { job: "job1", src: "images/job1/photo3.jpg", alt: "1st Gen at The Cellar event flyer" },
-    { job: "job1", src: "images/job1/photo4.jpg", alt: "1st Gen Rave event flyer" },
+    { job: "job1", src: "job1/photo1.jpg", alt: "1st Gen March 05 event flyer" },
+    { job: "job1", src: "job1/photo2.jpg", alt: "1st Gen March 05 record flyer" },
+    { job: "job1", src: "job1/photo3.jpg", alt: "1st Gen at The Cellar event flyer" },
+    { job: "job1", src: "job1/photo4.jpg", alt: "1st Gen Rave event flyer" },
 
-    { job: "job2", src: "images/job2/photo1.jpg", alt: "Lakeshore Festival lineup poster" },
-    { job: "job2", src: "images/job2/photo2.jpg", alt: "DJ performing for the crowd at Lakeshore Festival" },
-    { job: "job2", src: "images/job2/photo3.jpg", alt: "Backstage in front of the main stage screens" },
-    { job: "job2", src: "images/job2/photo4.jpg", alt: "DJ performing at sunset at Lakeshore Festival" },
+    { job: "job2", src: "job2/photo1.jpg", alt: "Lakeshore Festival lineup poster" },
+    { job: "job2", src: "job2/photo2.jpg", alt: "DJ performing for the crowd at Lakeshore Festival" },
+    { job: "job2", src: "job2/photo3.jpg", alt: "Backstage in front of the main stage screens" },
+    { job: "job2", src: "job2/photo4.jpg", alt: "DJ performing at sunset at Lakeshore Festival" },
 
-    { job: "job3", src: "images/job3/photo1.jpg", alt: "Sidepiece event poster" },
-    { job: "job3", src: "images/job3/photo2.jpg", alt: "Odd Mob event poster" },
-    { job: "job3", src: "images/job3/photo3.jpg", alt: "Up and Up poster featuring Omnom" },
-    { job: "job3", src: "images/job3/photo4.jpg", alt: "Up and Up poster featuring Shipwrek" },
+    { job: "job3", src: "job3/photo1.jpg", alt: "Sidepiece event poster" },
+    { job: "job3", src: "job3/photo2.jpg", alt: "Odd Mob event poster" },
+    { job: "job3", src: "job3/photo3.jpg", alt: "Up and Up poster featuring Omnom" },
+    { job: "job3", src: "job3/photo4.jpg", alt: "Up and Up poster featuring Shipwrek" },
 
-    { job: "job4", src: "images/job4/photo1.jpg", alt: "Luke Alexander event poster" },
-    { job: "job4", src: "images/job4/photo2.jpg", alt: "Yung Bae event poster" },
-    { job: "job4", src: "images/job4/photo3.jpg", alt: "Price Management record logo" },
-    { job: "job4", src: "images/job4/photo4.jpg", alt: "DJ Pauly D tour poster" }
+    { job: "job4", src: "job4/photo1.jpg", alt: "Luke Alexander event poster" },
+    { job: "job4", src: "job4/photo2.jpg", alt: "Yung Bae event poster" },
+    { job: "job4", src: "job4/photo3.jpg", alt: "Price Management record logo" },
+    { job: "job4", src: "job4/photo4.jpg", alt: "DJ Pauly D tour poster" }
 ];
 
 // Get the parts of the page we need
