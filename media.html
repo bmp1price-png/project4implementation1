@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+    Bennett Price - Portfolio Website (Media Page)
+    CS 111 Final Project
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media | Bennett Price</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER: home button (left) + contact dropdown (right) ===== -->
+    <header class="top-bar">
+        <a href="index.html" class="btn">← Home</a>
+
+        <!-- Contact button + dropdown (script.js opens and closes it) -->
+        <div class="contact-wrapper">
+            <button class="btn" id="contactBtn">Contact ▾</button>
+            <div class="contact-dropdown" id="contactDropdown">
+                <p class="contact-name">Bennett Price</p>
+                <p><span class="contact-label">Email:</span> <a href="mailto:b.pricemgmt@gmail.com">b.pricemgmt@gmail.com</a></p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+        <h1 class="name">Media</h1>
+
+        <!-- Dropdown to pick which job's photos to show (media.js reads the choice) -->
+        <div class="filter-bar">
+            <label for="jobSelect">Show photos from:</label>
+            <select id="jobSelect" onchange="showPhotos()">
+                <option value="all">All Jobs</option>
+                <option value="job1">1st Gen Global</option>
+                <option value="job2">PH Presents</option>
+                <option value="job3">Idol Roc</option>
+                <option value="job4">Price Management</option>
+            </select>
+        </div>
+
+        <!-- Full-size photo (hidden until a photo is clicked) -->
+        <div class="photo-viewer" id="photoViewer">
+            <img id="viewerImg" src="" alt="">
+            <p>Click the photo to go back to the gallery</p>
+        </div>
+
+        <!-- media.js adds the photos in here -->
+        <div class="photo-grid media-gallery" id="mediaGallery"></div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bottom-bar">
+        <a href="resume.pdf" class="btn">Resume</a>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="media.js"></script>
+</body>
+</html>

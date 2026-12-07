@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+    Bennett Price - Portfolio Website (Home Page)
+    CS 111 Final Project
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bennett Price | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER: social links (left) + contact dropdown (right) ===== -->
+    <header class="top-bar">
+
+        <!-- Social media links (open in a new tab) -->
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/bennettmprice" class="social-box">in</a>
+            <a href="https://www.instagram.com/_bennett.price_/" class="social-box">IG</a>
+        </div>
+
+        <!-- Contact button + dropdown (script.js opens and closes it) -->
+        <div class="contact-wrapper">
+            <button class="btn" id="contactBtn">Contact ▾</button>
+
+            <div class="contact-dropdown" id="contactDropdown">
+                <p class="contact-name">Bennett Price</p>
+                <p><span class="contact-label">Email:</span> <a href="mailto:b.pricemgmt@gmail.com">b.pricemgmt@gmail.com</a></p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+        <h1 class="name">Bennett Price</h1>
+
+        <!-- Profile photo -->
+        <div class="profile-photo">
+            <img src="images/profile.jpg" alt="Profile photo">
+        </div>
+
+        <!-- Job tabs: each one links to that job's page -->
+        <section class="jobs">
+            <h2>Experience</h2>
+            <div class="job-grid">
+                <a href="job1.html" class="job-card">
+                    <h3>1st Gen Global</h3>
+                    <p>Event Coordinator</p>
+                    <p class="dates">2024 – 2026</p>
+                </a>
+                <a href="job2.html" class="job-card">
+                    <h3>PH Presents</h3>
+                    <p>Talent Director & Artist Relations Director</p>
+                    <p class="dates">2025 – Present</p>
+                </a>
+                <a href="job3.html" class="job-card">
+                    <h3>Idol Roc</h3>
+                    <p>College Music Festival Producer</p>
+                    <p class="dates">2024 – Present</p>
+                </a>
+                <a href="job4.html" class="job-card">
+                    <h3>Price Management</h3>
+                    <p>Artist Manager</p>
+                    <p class="dates">2024 – Present</p>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== FOOTER: Resume + Media buttons ===== -->
+    <footer class="bottom-bar">
+        <a href="resume.pdf" class="btn">Resume</a>
+        <a href="media.html" class="btn">Media</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+    Bennett Price - Portfolio Website (Job Page: 1st Gen Global)
+    CS 111 Final Project
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1st Gen Global | Bennett Price</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER: back link (left) + contact dropdown (right) ===== -->
+    <header class="top-bar">
+        <a href="index.html" class="btn">← Home</a>
+
+        <!-- Contact button + dropdown (script.js opens and closes it) -->
+        <div class="contact-wrapper">
+            <button class="btn" id="contactBtn">Contact ▾</button>
+            <div class="contact-dropdown" id="contactDropdown">
+                <p class="contact-name">Bennett Price</p>
+                <p><span class="contact-label">Email:</span> <a href="mailto:b.pricemgmt@gmail.com">b.pricemgmt@gmail.com</a></p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+        <!-- Job title / company -->
+        <h1 class="name">Event Coordinator</h1>
+        <p class="job-company">1st Gen Global · 2024 – 2026</p>
+
+        <!-- Job description -->
+        <section class="job-description">
+            <h2>About the Role</h2>
+            <p>
+                I assisted in planning and executing events for 1st Gen Global, coordinating with vendors, managing schedules, and ensuring a seamless experience for attendees. My responsibilities included overseeing event logistics, communicating with stakeholders, and contributing to the overall success of each event.
+            </p>
+        </section>
+
+        <!-- Photos from this job -->
+        <section class="photo-media">
+            <h2>Photo Media</h2>
+            <div class="photo-grid">
+                <img src="images/job1/photo1.jpg" alt="1st Gen Global event flyer 1">
+                <img src="images/job1/photo2.jpg" alt="1st Gen Global event flyer 2">
+                <img src="images/job1/photo3.jpg" alt="1st Gen Global event flyer 3">
+                <img src="images/job1/photo4.jpg" alt="1st Gen Global event flyer 4">
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== FOOTER: Resume + Media buttons ===== -->
+    <footer class="bottom-bar">
+        <a href="resume.pdf" class="btn">Resume</a>
+        <a href="media.html" class="btn">Media</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

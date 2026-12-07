@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+    Bennett Price - Portfolio Website (Job Page: Idol Roc)
+    CS 111 Final Project
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idol Roc | Bennett Price</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER: back link (left) + contact dropdown (right) ===== -->
+    <header class="top-bar">
+        <a href="index.html" class="btn">← Home</a>
+
+        <!-- Contact button + dropdown (script.js opens and closes it) -->
+        <div class="contact-wrapper">
+            <button class="btn" id="contactBtn">Contact ▾</button>
+            <div class="contact-dropdown" id="contactDropdown">
+                <p class="contact-name">Bennett Price</p>
+                <p><span class="contact-label">Email:</span> <a href="mailto:b.pricemgmt@gmail.com">b.pricemgmt@gmail.com</a></p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+        <!-- Job title / company -->
+        <h1 class="name">College Music Festival Producer</h1>
+        <p class="job-company">Idol Roc · 2024 – Present</p>
+
+        <!-- Job description -->
+        <section class="job-description">
+            <h2>About the Role</h2>
+            <p>
+                I have worked my way up from being a general ambassador to leading the University of Oregon's team to now managing 25 colleges across the country. I help them develop their own music festivals and provide them with the tools to do so. I also help them book artists and manage their events. I have been able to work with some of the biggest names in the music industry and have been able to provide my team with the resources they need to succeed.
+            </p>
+        </section>
+
+        <!-- Photos from this job -->
+        <section class="photo-media">
+            <h2>Photo Media</h2>
+            <div class="photo-grid">
+                <img src="images/job3/photo1.jpg" alt="Sidepiece at McDonald Theatre event poster">
+                <img src="images/job3/photo2.jpg" alt="Odd Mob at McDonald Theatre event poster">
+                <img src="images/job3/photo3.jpg" alt="Up & Up College Festival Series poster featuring Omnom">
+                <img src="images/job3/photo4.jpg" alt="Up & Up College Festival Series poster featuring Shipwrek">
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== FOOTER: Resume + Media buttons ===== -->
+    <footer class="bottom-bar">
+        <a href="resume.pdf" class="btn">Resume</a>
+        <a href="media.html" class="btn">Media</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+    Bennett Price - Portfolio Website (Job Page: PH Presents)
+    CS 111 Final Project
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PH Presents | Bennett Price</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER: back link (left) + contact dropdown (right) ===== -->
+    <header class="top-bar">
+        <a href="index.html" class="btn">← Home</a>
+
+        <!-- Contact button + dropdown (script.js opens and closes it) -->
+        <div class="contact-wrapper">
+            <button class="btn" id="contactBtn">Contact ▾</button>
+            <div class="contact-dropdown" id="contactDropdown">
+                <p class="contact-name">Bennett Price</p>
+                <p><span class="contact-label">Email:</span> <a href="mailto:b.pricemgmt@gmail.com">b.pricemgmt@gmail.com</a></p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+        <!-- Job title / company -->
+        <h1 class="name">Talent Director & Artist Relations Director</h1>
+        <p class="job-company">PH Presents · 2025 – Present</p>
+
+        <!-- Job description -->
+        <section class="job-description">
+            <h2>About the Role</h2>
+            <p>
+                I managed talent relations and artist relations for PH Presents, coordinating with artists, booking talent, and ensuring smooth communication between performers and event organizers. My responsibilities included negotiating contracts, scheduling performances, and fostering positive relationships with artists to enhance the overall event experience.
+            </p>
+        </section>
+
+        <!-- Photos from this job -->
+        <section class="photo-media">
+            <h2>Photo Media</h2>
+            <div class="photo-grid mixed">
+                <img src="images/job2/photo1.jpg" alt="Lakeshore Arts & Music Festival lineup poster">
+                <img src="images/job2/photo2.jpg" alt="DJ performing for the crowd at Lakeshore Festival">
+                <img src="images/job2/photo3.jpg" alt="Backstage in front of the main stage screens">
+                <img src="images/job2/photo4.jpg" alt="DJ performing at sunset at Lakeshore Festival">
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== FOOTER: Resume + Media buttons ===== -->
+    <footer class="bottom-bar">
+        <a href="resume.pdf" class="btn">Resume</a>
+        <a href="media.html" class="btn">Media</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
